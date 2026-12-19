@@ -1,3 +1,6 @@
+# Copyright (c) AIH-Infra contributors (AIH-Infra contributions only).
+# Source: https://github.com/AIH-Infra/AIH-Contexture
+# For AIH-Infra contributions, see NOTICE (section 7(b)-(d): attribution, origin and publicity).
 """Shared visible controls for classical marginalia in all UI entry points."""
 from __future__ import annotations
 

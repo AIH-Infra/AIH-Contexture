@@ -205,3 +205,9 @@ Contexture 在这些引擎之上统一页码锚点、Middle JSON、学术 Markdo
 分发修改版时，须显著标明修改及日期，保留适用的版权和许可声明，并将受 GPL 覆盖的整个衍生作品按 GPL 授权。分发目标代码时，须按 GPL 第 6 条提供完整对应源码或合规的源码获取方式。独立作品的简单聚合按第 5 条处理。
 
 完整条款见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。第三方材料依各自许可执行。
+
+### 来源标识与在线服务
+
+本版相关源码中的署名、修改标识和禁止冒用作者背书条款见 [NOTICE](NOTICE)。在线部署建议列出项目来源和实际运行版本的源码链接。
+
+来源标识示例：[AIH-Infra / AIH-Contexture](https://github.com/AIH-Infra/AIH-Contexture) · 版本或提交号 · 修改说明 · 对应源码链接。

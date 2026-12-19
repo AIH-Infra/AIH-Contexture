@@ -1,3 +1,6 @@
+# Copyright (c) AIH-Infra contributors (AIH-Infra contributions only).
+# Source: https://github.com/AIH-Infra/AIH-Contexture
+# For AIH-Infra contributions, see NOTICE (section 7(b)-(d): attribution, origin and publicity).
 """Classical marginalia analysis: locator codes, text marginalia, body restore.
 
 An evidence-driven analysis phase for classical-edition rendering (Loeb and

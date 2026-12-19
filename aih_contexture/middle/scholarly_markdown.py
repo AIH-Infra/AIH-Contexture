@@ -1,3 +1,6 @@
+# Copyright (c) AIH-Infra contributors (AIH-Infra contributions only).
+# Source: https://github.com/AIH-Infra/AIH-Contexture
+# For AIH-Infra contributions, see NOTICE (section 7(b)-(d): attribution, origin and publicity).
 from __future__ import annotations
 
 from aih_contexture.middle.storage import decode_middle_storage
