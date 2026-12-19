@@ -94,3 +94,13 @@ Datalab 项目（Endless Labs, Inc.）：
 - 模型权重（Indra 的 OpenRAIL-M、PP-DocLayoutV3 ONNX、PP-OCR 权重等）不随本项目分发，各自许可由使用者在下载时确认
 
 本项目整体使用 GPL-3.0-or-later 许可证。
+
+下游署名与源码提供
+
+依据 GPL 第 7 条 (b)，对 AIH-Infra 有权设定本条款的原创贡献，下游分发含有这些贡献的版本时，必须在相关材料或作品显示的适当法律声明中保留以下来源署名。
+
+> AIH-Infra / AIH-Contexture — https://github.com/AIH-Infra/AIH-Contexture
+
+分发修改版时，须显著标明修改及日期，保留适用的版权和许可声明，并将受 GPL 覆盖的整个衍生作品按 GPL 授权。分发目标代码时，须按 GPL 第 6 条提供完整对应源码或合规的源码获取方式。独立作品的简单聚合按第 5 条处理。
+
+第三方材料依各自许可执行。

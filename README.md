@@ -195,3 +195,13 @@ Contexture 在这些引擎之上统一页码锚点、Middle JSON、学术 Markdo
 ## 许可证
 
 本项目按 [GPL-3.0-or-later](LICENSE) 发布，第三方代码和模型的来源与许可见 [NOTICE](NOTICE)。Indra 权重采用修改版 OpenRAIL-M 条款，见 [MODEL_LICENSE](MODEL_LICENSE)；权重不随发行包分发。Chrome ScreenAI 的 DLL 和模型属于 Google 专有组件，也不随包分发。其他第三方权重及外部服务仍受各自许可证和服务条款约束。
+
+### 下游署名与源码提供
+
+依据 GPL 第 7 条 (b)，对 AIH-Infra 有权设定本条款的原创贡献，下游分发含有这些贡献的版本时，必须在相关材料或作品显示的适当法律声明中保留以下来源署名。
+
+> AIH-Infra / AIH-Contexture — https://github.com/AIH-Infra/AIH-Contexture
+
+分发修改版时，须显著标明修改及日期，保留适用的版权和许可声明，并将受 GPL 覆盖的整个衍生作品按 GPL 授权。分发目标代码时，须按 GPL 第 6 条提供完整对应源码或合规的源码获取方式。独立作品的简单聚合按第 5 条处理。
+
+完整条款见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。第三方材料依各自许可执行。
